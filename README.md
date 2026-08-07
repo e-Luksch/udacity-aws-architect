@@ -309,6 +309,11 @@
 - [x] Screenshot: The index.html webpage showing a successfully published news item (headline + image) submitted after all security controls were applied.
 <img width="1920" height="926" alt="Local Arca Times" src="https://github.com/user-attachments/assets/2150c848-c90b-49db-a6f9-bec90ee2cade" />
 
+> **_NOTE:_**
+> The first images are not loading anymore, because the s3-presigned URLs generated in the Lambda (`LocalAreaTimesNewsUpdater` -> `s3.generate_presigned_url(...)`) are only valid for **1 hour** (3600 seconds).
+> When i took the Screenshot, the presigned urls of the first images are not valid anymore.
+> 
+
 --- 
 
 - [x] Screenshot: The contents of the /uploads folder inside your S3 bucket.
